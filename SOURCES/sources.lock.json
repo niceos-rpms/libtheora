@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "patches": 3,
+    "sources": 1,
+    "total": 4
+  },
+  "items": [
+    {
+      "dst_name": "libtheora-1.1.1.tar.xz",
+      "gost12": "05943c7df58690c5083d8a5a6c073a0c4374e1b17517b47f3610dc32aa99fdb0",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libtheora-1.1.1.tar.xz",
+      "remote_url": "http://downloads.xiph.org/releases/theora/libtheora-1.1.1.tar.xz",
+      "sha256": "f36da409947aa2b3dcc6af0a8c2e3144bc19db2ed547d64e9171c59c66561c61",
+      "size": 1434496,
+      "token": "http://downloads.xiph.org/releases/theora/libtheora-1.1.1.tar.xz",
+      "wanted": "libtheora-1.1.1.tar.xz"
+    },
+    {
+      "dst_name": "libtheora-1.1.1-fix-pp_sharp_mod-calc.patch",
+      "gost12": "b3f11f064decf4b7b57fb79490b1728862a7fb0ca6aef3c557120e1782d9591c",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "libtheora-1.1.1-fix-pp_sharp_mod-calc.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/libtheora/raw/rawhide/f/libtheora-1.1.1-fix-pp_sharp_mod-calc.patch",
+      "sha256": "726bff113ddb900865d07865f37bccaf1eb88d0f16c22e885cb3c8dc280c1069",
+      "size": 1032,
+      "token": "https://src.fedoraproject.org/rpms/libtheora/raw/rawhide/f/libtheora-1.1.1-fix-pp_sharp_mod-calc.patch",
+      "wanted": "libtheora-1.1.1-fix-pp_sharp_mod-calc.patch"
+    },
+    {
+      "dst_name": "libtheora-1.1.1-libpng16.patch",
+      "gost12": "8c2a03c8cbf77323d3ecd49c4674f09ee57ec5f91e71711fe666af6d60a445c3",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "libtheora-1.1.1-libpng16.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/libtheora/raw/rawhide/f/libtheora-1.1.1-libpng16.patch",
+      "sha256": "e4c9a8dc798c596ed32a2a720020ae27a0e72f5add1a47cb8fadebe0e7180d7e",
+      "size": 512,
+      "token": "https://src.fedoraproject.org/rpms/libtheora/raw/rawhide/f/libtheora-1.1.1-libpng16.patch",
+      "wanted": "libtheora-1.1.1-libpng16.patch"
+    },
+    {
+      "dst_name": "libtheora-1.1.1-libm.patch",
+      "gost12": "2ac6fe3d7f37795bdbee140e064ccea78405d53b076b8397d42c65d3c054c82f",
+      "index": 2,
+      "kind": "Patch",
+      "pool_path": "libtheora-1.1.1-libm.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/libtheora/raw/rawhide/f/libtheora-1.1.1-libm.patch",
+      "sha256": "8b5abcd501914192efaa63695b5c27bd8c4e140f5218e83e7645d67ebf9cf647",
+      "size": 679,
+      "token": "https://src.fedoraproject.org/rpms/libtheora/raw/rawhide/f/libtheora-1.1.1-libm.patch",
+      "wanted": "libtheora-1.1.1-libm.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libtheora",
+    "dir_policy": "spec-basename",
+    "epoch": "1",
+    "evr": "1:1.1.1-1",
+    "name": "libtheora",
+    "release": "1",
+    "version": "1.1.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libtheora.spec",
+    "gost12": "6b47a69f921b1acf304167be1bb1058df70ddf7e334c303d8051a312237f795e",
+    "preprocessed_sha256": "b734efd68813ad647a5e52fc4ab0707b878312592dc5633ed5324fa7c870be64",
+    "sha256": "584da7be48e833a6cb2cd4839678d91baf75999bd827f063eb62fcc183b1f8cc"
+  }
+}

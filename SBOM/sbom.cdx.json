@@ -1,0 +1,202 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.theora.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "libtheora",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libtheora"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:1.1.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "584da7be48e833a6cb2cd4839678d91baf75999bd827f063eb62fcc183b1f8cc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "cd291aeb456ed431da93a7d26be9516ca9d00d9b0b67fa21908bd5478af3a9f9"
+        }
+      ],
+      "purl": "pkg:rpm/libtheora@1.1.1-1?epoch=1",
+      "type": "library",
+      "version": "1.1.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f36da409947aa2b3dcc6af0a8c2e3144bc19db2ed547d64e9171c59c66561c61"
+        }
+      ],
+      "name": "libtheora-1.1.1.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://downloads.xiph.org/releases/theora/libtheora-1.1.1.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libtheora-1.1.1.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "726bff113ddb900865d07865f37bccaf1eb88d0f16c22e885cb3c8dc280c1069"
+        }
+      ],
+      "name": "libtheora-1.1.1-fix-pp_sharp_mod-calc.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libtheora/raw/rawhide/f/libtheora-1.1.1-fix-pp_sharp_mod-calc.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libtheora-1.1.1-fix-pp_sharp_mod-calc.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e4c9a8dc798c596ed32a2a720020ae27a0e72f5add1a47cb8fadebe0e7180d7e"
+        }
+      ],
+      "name": "libtheora-1.1.1-libpng16.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libtheora/raw/rawhide/f/libtheora-1.1.1-libpng16.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libtheora-1.1.1-libpng16.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8b5abcd501914192efaa63695b5c27bd8c4e140f5218e83e7645d67ebf9cf647"
+        }
+      ],
+      "name": "libtheora-1.1.1-libm.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libtheora/raw/rawhide/f/libtheora-1.1.1-libm.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libtheora-1.1.1-libm.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.theora.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "libtheora",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libtheora"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:1.1.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "584da7be48e833a6cb2cd4839678d91baf75999bd827f063eb62fcc183b1f8cc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "cd291aeb456ed431da93a7d26be9516ca9d00d9b0b67fa21908bd5478af3a9f9"
+        }
+      ],
+      "purl": "pkg:rpm/libtheora@1.1.1-1?epoch=1",
+      "type": "library",
+      "version": "1.1.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
